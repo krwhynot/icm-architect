@@ -72,7 +72,7 @@ Real workspaces mix forms (a record library whose records are mini knowledge bun
 **3. Classify every file** into one of five roles:
 - **Catalog** — identity/routing (becomes or feeds `CLAUDE.md` / index files)
 - **Contract** — describes how a step works (becomes a `CONTEXT.md`)
-- **Factory** — stable reference (→ `_shared/`, `_system/`, or `references/`)
+- **Factory** — stable reference (→ `_shared/` or `references/`)
 - **Product** — run-specific artifacts (→ stage `output/` or record folders)
 - **Dead** — stale, duplicated, or superseded (→ propose `_archive/`, never silently delete)
 
@@ -100,7 +100,7 @@ If a step fails, fix the structure — not by explaining more, but by moving or 
 
 - **Don't over-structure.** The ladder runs: chat → saved prompt/skill → folders + one agent. Only climb when the rung below is genuinely automated and repeating. A workspace for a thing done twice is scaffolding, not architecture.
 - **Know where ICM loses.** Real-time multi-agent collaboration, high-concurrency multi-user serving, and automated mid-pipeline branching genuinely need framework code. ICM is for sequential, human-reviewed, repeatable work — which is most knowledge work, but not all of it.
-- **Anti-patterns seen in the wild:** duplicated entry files that drift (generate one from the other, or make one a pointer); schema documents that mandate names the actual files stopped using (update the schema or the files — pick one); hand-edits to generated indexes; workshop sessions that produce slides instead of structured data (every working session should end in an artifact the structure can hold); patterns declared top-down (one team complaining is a gripe — the same shape appearing three independent times is structure).
+- **Anti-patterns seen in the wild:** duplicated entry files that drift (generate one from the other, or make one a pointer); schema documents that mandate names the actual files stopped using (update the schema or the files — pick one); hand-edits to generated indexes; moves that land on a path already taken (`CLAUDE.md` → `CONTEXT.md` beside an existing `context.md` — Windows and macOS see one file and the move overwrites it silently; check every destination case-insensitively before writing, and surface collisions at the approval gate); workshop sessions that produce slides instead of structured data (every working session should end in an artifact the structure can hold); patterns declared top-down (one team complaining is a gripe — the same shape appearing three independent times is structure).
 
 ## References
 
